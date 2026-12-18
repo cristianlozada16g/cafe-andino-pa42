@@ -1,0 +1,22 @@
+/* Café Andino - Evaluación Integral (Bootstrap 5.3 + jQuery) - Autor: Lozada Garcia, Christian Rokail */
+:root{--cafe:#4b2e1f;--crema:#f6efe6;--verde:#4f6f52;--acento:#c8782f;--texto:#2b1d14}
+body{background:var(--crema);color:var(--texto);font-family:"Lato",Arial,sans-serif}
+h1,h2,h3,.navbar-brand{font-family:"Playfair Display",Georgia,serif;color:var(--cafe)}
+a{color:var(--verde);font-weight:700}
+.navbar{background:var(--cafe)}
+.navbar-brand{color:var(--crema)!important;font-size:1.4rem}
+.navbar .nav-link{color:var(--crema);border-radius:2rem;padding:.45rem .9rem}
+.navbar .nav-link:hover,.navbar .nav-link.active{background:var(--acento);color:#fff}
+.btn-cafe{background:#a85f1f;color:#fff;font-weight:700}
+.btn-cafe:hover{background:#8a4d17;color:#fff}
+.slide-img{height:420px;object-fit:cover}
+.carousel-caption{background:rgba(43,29,20,.65);border-radius:.8rem}
+.carousel-caption h2,.carousel-caption h3{color:var(--crema)}
+.tarjeta{border-top:4px solid var(--acento)}
+.table thead th{background:var(--cafe);color:var(--crema)}
+.cafes-slider .slick-slide{padding:0 .5rem}
+.slick-prev:before,.slick-next:before{color:var(--cafe)}
+.slick-dots li button:before{color:var(--cafe)}
+.pie{background:var(--cafe);color:var(--crema);font-size:.9rem}
+.pie a{color:#f1c48f}
+@media (max-width:576px){.slide-img{height:260px}}

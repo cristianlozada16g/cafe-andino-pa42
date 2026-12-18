@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Formulario de reserva y ubicación de Café Andino.">
+<title>Contacto | Café Andino</title>
+<link rel="icon" href="../media/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html"><img src="../media/logo.svg" alt="Logo de Café Andino" width="44" height="44"><span>Café Andino</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse justify-content-end" id="menu"><ul class="navbar-nav gap-lg-1"><li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li><li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li><li class="nav-item"><a class="nav-link" href="historia.html">Historia</a></li><li class="nav-item"><a class="nav-link active" href="contacto.html" aria-current="page">Contacto</a></li></ul></div>
+  </div>
+</nav>
+<main class="container py-4">
+<h1 class="text-center">Reserva tu café</h1>
+<div class="row g-4">
+  <section class="col-lg-7">
+    <form id="formReserva" class="card card-body" novalidate>
+      <div class="mb-3"><label for="nombre" class="form-label">Nombre completo</label><input type="text" class="form-control" id="nombre" name="nombre" placeholder="Ej. Ana Torres"></div>
+      <div class="mb-3"><label for="correo" class="form-label">Correo electrónico</label><input type="email" class="form-control" id="correo" name="correo" placeholder="nombre@correo.com"></div>
+      <div class="row">
+        <div class="col-md-6 mb-3"><label for="telefono" class="form-label">Teléfono (9 dígitos)</label><input type="tel" class="form-control" id="telefono" name="telefono" maxlength="9" placeholder="987654321"></div>
+        <div class="col-md-6 mb-3"><label for="fecha" class="form-label">Fecha de recojo</label><input type="date" class="form-control" id="fecha" name="fecha"></div>
+      </div>
+      <div class="row">
+        <div class="col-md-8 mb-3"><label for="cafe" class="form-label">Tipo de café</label><select class="form-select" id="cafe" name="cafe"><option value="">Selecciona una opción</option><option>Cumbre Dulce</option><option>Bosque Nuboso</option><option>Selva Central</option><option>Alta Montaña</option><option>Reserva Especial</option></select></div>
+        <div class="col-md-4 mb-3"><label for="cantidad" class="form-label">Bolsas (1 a 20)</label><input type="number" class="form-control" id="cantidad" name="cantidad" value="1"></div>
+      </div>
+      <p class="fw-bold mb-1">Molienda</p>
+      <div class="opciones mb-3"><div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="molienda" id="grano" value="grano" checked><label class="form-check-label" for="grano">En grano</label></div><div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="molienda" id="molido" value="molido"><label class="form-check-label" for="molido">Molido</label></div></div>
+      <div class="form-check mb-3"><input class="form-check-input" type="checkbox" id="boletin" name="boletin" value="si"><label class="form-check-label" for="boletin">Quiero recibir novedades por correo</label></div>
+      <div class="mb-3"><label for="mensaje" class="form-label">Mensaje (opcional)</label><textarea class="form-control" id="mensaje" name="mensaje" rows="3" maxlength="300" placeholder="Cuéntanos si tienes alguna indicación"></textarea></div>
+      <div class="d-flex flex-wrap gap-2"><button type="submit" class="btn btn-cafe">Enviar reserva</button><button type="reset" class="btn btn-success">Limpiar</button></div>
+    </form>
+  </section>
+  <aside class="col-lg-5">
+    <h2 class="h4">Visítanos</h2>
+    <p>Av. Camino Real, San Isidro, Lima. Atendemos de lunes a sábado de 8:00 a 20:00.</p>
+    <div class="ratio ratio-16x9 rounded overflow-hidden border border-2"><iframe title="Mapa de ubicación de Café Andino en San Isidro, Lima" src="https://www.google.com/maps?q=San+Isidro,+Lima,+Peru&amp;output=embed" loading="lazy" allowfullscreen></iframe></div>
+  </aside>
+</div>
+</main>
+<footer class="pie text-center py-3 mt-4">
+  <div class="container">
+    <p class="mb-1">© 2026 Café Andino · Proyecto de Diseño y Desarrollo Web (NRC 4597.202620) · Lozada Garcia, Christian Rokail</p>
+    <p class="mb-0 small">Referencias: Otto, M., Thornton, J. y colaboradores de Bootstrap. (2024). <em>Bootstrap v5.3</em>. <a href="https://getbootstrap.com">https://getbootstrap.com</a> · OpenJS Foundation. (2023). <em>jQuery</em>. <a href="https://jquery.com">https://jquery.com</a> · Mozilla Developer Network. (s. f.). <em>HTML y CSS: guías para desarrolladores web</em>. <a href="https://developer.mozilla.org/es/">https://developer.mozilla.org/es/</a></p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.20.0/dist/jquery.validate.min.js"></script><script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.all.min.js"></script><script src="../js/plugins.js"></script>
+</body>
+</html>

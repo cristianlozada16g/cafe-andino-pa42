@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lista de precios y notas de cata de nuestros cafés peruanos.">
+<title>Productos | Café Andino</title>
+<link rel="icon" href="../media/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html"><img src="../media/logo.svg" alt="Logo de Café Andino" width="44" height="44"><span>Café Andino</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse justify-content-end" id="menu"><ul class="navbar-nav gap-lg-1"><li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li><li class="nav-item"><a class="nav-link active" href="productos.html" aria-current="page">Productos</a></li><li class="nav-item"><a class="nav-link" href="historia.html">Historia</a></li><li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li></ul></div>
+  </div>
+</nav>
+<main class="container py-4">
+<h1 class="text-center">Nuestros cafés</h1>
+<p class="text-center">Elige tu perfil de sabor. Todos los precios incluyen IGV.</p>
+<figure class="text-center"><img src="../media/granos-cafe.jpg" class="img-fluid rounded shadow" alt="Primer plano de granos de café tostado en distintos tonos de marrón" width="1200" height="300"><figcaption class="small mt-2">Café tostado en lotes pequeños.</figcaption></figure>
+<div class="table-responsive my-4">
+<table class="table table-striped table-hover align-middle bg-white">
+  <caption class="caption-top fw-bold">Lista de precios de café tostado en grano</caption>
+  <thead><tr><th scope="col">Producto</th><th scope="col">Origen</th><th scope="col">Tostado</th><th scope="col">250 g (S/)</th><th scope="col">500 g (S/)</th></tr></thead>
+  <tbody><tr><th scope="row">Cumbre Dulce</th><td>Cusco</td><td>Medio</td><td>32.00</td><td>60.00</td></tr><tr><th scope="row">Bosque Nuboso</th><td>Amazonas</td><td>Medio-claro</td><td>35.00</td><td>66.00</td></tr><tr><th scope="row">Selva Central</th><td>Junín</td><td>Oscuro</td><td>30.00</td><td>56.00</td></tr><tr><th scope="row">Alta Montaña</th><td>Cajamarca</td><td>Claro</td><td>38.00</td><td>72.00</td></tr><tr><th scope="row">Reserva Especial</th><td>Puno</td><td>Medio</td><td>45.00</td><td>86.00</td></tr></tbody>
+  <tfoot><tr class="table-success"><th scope="row" colspan="3">Envío gratis en compras desde S/ 150</th><td colspan="2">Precios vigentes 2026</td></tr></tfoot>
+</table>
+</div>
+<div class="text-center mb-4"><button type="button" class="btn btn-cafe" data-bs-toggle="modal" data-bs-target="#modalEnvio">Ver información de recojo y envío</button></div>
+<h2 class="h3">Notas de cata</h2>
+<div class="row row-cols-1 row-cols-md-3 g-3"><div class="col"><div class="card tarjeta h-100"><div class="card-body"><h3 class="h5">Cumbre Dulce</h3><p class="mb-0">Chocolate, caramelo y cuerpo suave.</p></div></div></div><div class="col"><div class="card tarjeta h-100"><div class="card-body"><h3 class="h5">Bosque Nuboso</h3><p class="mb-0">Cítricos, flores y acidez brillante.</p></div></div></div><div class="col"><div class="card tarjeta h-100"><div class="card-body"><h3 class="h5">Selva Central</h3><p class="mb-0">Cacao amargo, nuez y final largo.</p></div></div></div></div>
+<div class="modal fade" id="modalEnvio" tabindex="-1" aria-labelledby="modalEnvioTitulo" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><h2 class="modal-title h5" id="modalEnvioTitulo">Recojo y envío</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+    <div class="modal-body"><p>Reserva en línea y recoge tu café en nuestra tienda de San Isidro, de lunes a sábado de 8:00 a 20:00.</p><p class="mb-0">El envío es gratis en compras desde <strong>S/ 150</strong>.</p></div>
+    <div class="modal-footer"><a class="btn btn-cafe" href="contacto.html">Reservar</a><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button></div>
+  </div></div>
+</div>
+</main>
+<footer class="pie text-center py-3 mt-4">
+  <div class="container">
+    <p class="mb-1">© 2026 Café Andino · Proyecto de Diseño y Desarrollo Web (NRC 4597.202620) · Lozada Garcia, Christian Rokail</p>
+    <p class="mb-0 small">Referencias: Otto, M., Thornton, J. y colaboradores de Bootstrap. (2024). <em>Bootstrap v5.3</em>. <a href="https://getbootstrap.com">https://getbootstrap.com</a> · OpenJS Foundation. (2023). <em>jQuery</em>. <a href="https://jquery.com">https://jquery.com</a> · Mozilla Developer Network. (s. f.). <em>HTML y CSS: guías para desarrolladores web</em>. <a href="https://developer.mozilla.org/es/">https://developer.mozilla.org/es/</a></p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="../js/plugins.js"></script>
+</body>
+</html>
